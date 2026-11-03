@@ -1,0 +1,2 @@
+# DBMS-LAB-ASSIGNMENT-1
+DBMS SQL Assignment Queries
